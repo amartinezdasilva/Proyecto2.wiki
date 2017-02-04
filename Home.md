@@ -5,7 +5,8 @@ Para empezar crearemos la marca en el punto que nosotros queramos, para eso le d
 También no nos podemos olvidar de todos los permisos necesarios para el funcionamiento del proyecto, y necesitaremos también la api de google para que funcione.
 
 Otra parte de este proyecto es que la marca este dentro de un círculo el cual tenga un radio de unos 100 metros , lo unico que tenemos que hacer es buscar unas coordenas cercanas a la marca y usarlas como centro del circulo y indicarle el radio eso se hace con el siguiente codigo:
-  CircleOptions circleOptions = new CircleOptions()
+  
+CircleOptions circleOptions = new CircleOptions()
                 .center(center)
                 .radius(radius)
                 .strokeColor(Color.parseColor("#0D47A1"))
